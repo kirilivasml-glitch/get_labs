@@ -1,0 +1,2 @@
+Relative humidity = 43.0 %
+Temperature = 21.9 C
